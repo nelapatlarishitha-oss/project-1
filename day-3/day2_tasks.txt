@@ -1,0 +1,5 @@
+cloud aws virtual machine
+azure virtual machine
+google compute engine
+aws
+PEM

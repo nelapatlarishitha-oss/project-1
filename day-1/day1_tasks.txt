@@ -1,0 +1,14 @@
+amazon web services
+azure virtual machine
+google cloud provider
+on trim
+jira- is a plannig tool
+UI-User Interface
+UE-User Experience
+jar war- artifact
+IAC is a tool
+ANSIBLE is tool to install in minutes
+EC2-Elastic compute 2
+CIDE-Continuous Integration Continuous Delivery 
+LINUX commands
+
